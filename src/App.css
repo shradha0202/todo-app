@@ -1,0 +1,75 @@
+/* Background for the whole app */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card styling */
+.todo-card {
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  background-color: #ffffff;
+}
+
+/* Title */
+.title {
+  font-weight: bold;
+  color: #1976d2;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-style: italic;
+  color: #555;
+}
+
+/* TodoForm styles */
+form {
+  display: flex;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+button {
+  background: linear-gradient(45deg, #1976d2, #42a5f5);
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #1565c0, #1e88e5);
+}
+
+/* TodoItem styles */
+.MuiListItem-root {
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background-color: #fafafa;
+  transition: background-color 0.3s ease;
+}
+
+.MuiListItem-root:hover {
+  background-color: #f0f0f0;
+}
+
+.MuiListItemText-primary {
+  font-weight: bold;
+}
+
+.completed .MuiListItemText-primary {
+  text-decoration: line-through;
+  color: gray;
+}
